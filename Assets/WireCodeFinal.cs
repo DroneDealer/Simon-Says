@@ -131,7 +131,7 @@ public class WireCodeFinal : MonoBehaviour
     {
         int colorIndex = Random.Range(0, 3);
         currentTarget = (ZoneColor)colorIndex;
-        pulseSpeed = 150f * (1f + 0.5f * (currentRound - 1));
+        pulseSpeed = 100f * (1f + 0.5f * (currentRound - 1));
 
         switch (currentTarget)
         {
