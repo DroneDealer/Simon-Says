@@ -66,5 +66,5 @@
     "explorer.fileNesting.patterns": {
         "*.sln": "*.csproj"
     },
-    "dotnet.defaultSolution": "Bomb Defusal.sln"
+    "dotnet.defaultSolution": "Simon Says.sln"
 }
